@@ -186,12 +186,12 @@ git init   # initialize a new, empty Git repository in the current directory
   - project files (README.md, setup-notes.md, screenshots/) were copied
     directly into the repository directory using VS Code's remote file explorer
 
-- creating repository in on GitHub website
-  - go to GitHub New Repository
-  - set the name to  lab-01-debian-dev-environment
-  - no README, license, or gitignore (since I already have a local project)
+- creating the repository on GitHub
+  - navigated to GitHub -> New Repository
+  - set repository name to `lab-01-debian-dev-environment`
+  - did not initialize with README, license, or .gitignore (since I already have a local project)
 
-- staging, committing, and pushing to GitHub
+- staging, committing, and pushing the project to GitHub
 ```bash
 git status   # show the current state of the working directory (staged, unstaged, or untracked) 
 git add .   # stage all files in the repository
